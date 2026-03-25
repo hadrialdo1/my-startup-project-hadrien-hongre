@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>My Startup</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f7f9fc;
+      }
+
+      .container {
+        width: 900px;
+        margin: 0 auto;
+      }
+
+      .banner {
+        background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url("images/paris.jpg");
+        background-size: cover;
+        background-position: center;
+        padding: 150px 0;
+      }
+
+      .banner h1 {
+        color: white;
+        font-size: 50px;
+        margin: 0;
+      }
+
+      .banner h2 {
+        color: white;
+        font-size: 30px;
+        opacity: 0.8;
+      }
+
+      .btn-blue {
+        background-color: #6B72E1;
+        color: white;
+        padding: 15px 30px;
+        border-radius: 4px;
+        display: inline-block;
+        text-decoration: none;
+      }
+
+      .btn-blue:hover {
+        background-color: #4e54c8;
+      }
+
+      .cards {
+        display: flex;
+        flex-wrap: wrap;
+      }
+
+      .card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 20px;
+        margin: 10px;
+        flex-basis: 250px;
+        flex-grow: 1;
+        background: white;
+        border-radius: 6px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      }
+
+      .card img {
+        width: 120px;
+        border-radius: 6px;
+      }
+
+      .card h3 {
+        flex-grow: 1;
+        padding-left: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="banner">
+      <div class="container">
+        <h1>Build your future 🚀</h1>
+        <h2>Learn coding and create your startup</h2>
+        <a href="#" class="btn-blue">Start now</a>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2>Our campuses</h2>
+
+      <div class="cards">
+        <div class="card">
+          <img src="images/paris.jpg" alt="Paris">
+          <h3>Paris</h3>
+        </div>
+
+        <div class="card">
+          <img src="images/london.jpg" alt="London">
+          <h3>London</h3>
+        </div>
+
+        <div class="card">
+          <img src="images/newyork.jpg" alt="New York">
+          <h3>New York</h3>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
